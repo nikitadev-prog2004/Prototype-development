@@ -1,0 +1,42 @@
+{
+  "accruals": [
+    {
+      "accrual_id": 700101,
+      "date": "2026-12-05",
+      "unit_number": "700101-0001-1",
+      "accrued_category": "POSTING",
+      "operation": "sale",
+      "posting": {
+        "product": {
+          "sku": 1500100,
+          "quantity": 2,
+          "seller_price": 1500,
+          "commission": 300,
+          "delivery": 100,
+          "advertising": 150
+        }
+      }
+    },
+    {
+      "accrual_id": 700102,
+      "date": "2026-12-07",
+      "unit_number": "700102-0001-1",
+      "accrued_category": "POSTING",
+      "operation": "sale",
+      "posting": {
+        "product": {
+          "sku": 1500200,
+          "quantity": 2,
+          "seller_price": 1200,
+          "commission": 240,
+          "delivery": 120,
+          "advertising": 80
+        }
+      }
+    }
+  ],
+  "control": {
+    "operations": 2,
+    "revenue": 5400
+  }
+}

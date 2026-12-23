@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>EXPIM · Управленческая аналитика</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#summary">EXPIM</a>
+    <nav aria-label="Разделы">
+      <a href="#summary">Сводка</a>
+      <a href="#sales">Продажи</a>
+      <a href="#receipts">Поступления</a>
+      <a href="#stock">Остатки</a>
+      <a href="#sync">Загрузка данных</a>
+    </nav>
+    <div class="top-actions">
+      <button class="btn" type="button" data-action="new-receipt">Добавить поступление</button>
+      <button class="btn primary" type="button" data-action="new-sale">Добавить продажу</button>
+    </div>
+  </header>
+
+  <form class="filters" id="filters" aria-label="Фильтры">
+    <label>Период
+      <select name="preset">
+        <option value="all">Всё время</option>
+        <option value="yesterday">Вчера</option>
+        <option value="week">Последние 7 дней</option>
+        <option value="month">Этот месяц</option>
+        <option value="custom">Свой период</option>
+      </select>
+    </label>
+    <label>С <input type="date" name="date_from"></label>
+    <label>По <input type="date" name="date_to"></label>
+    <label>Площадка <select name="marketplace_id"></select></label>
+    <label>Товар <select name="product_id"></select></label>
+    <button class="link" type="button" data-action="clear-filters" hidden>Сбросить фильтры</button>
+  </form>
+
+  <main id="view" tabindex="-1" aria-live="polite"></main>
+
+  <dialog id="drawer" class="drawer" aria-labelledby="drawer-title"></dialog>
+  <dialog id="modal" class="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <div id="tooltip" class="tooltip" hidden></div>
+</body>
+</html>

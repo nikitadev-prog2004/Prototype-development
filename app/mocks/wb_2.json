@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "rrdId": 900001,
+      "srid": "wb-srid-5501",
+      "docTypeName": "Продажа",
+      "saleDt": "2026-12-06T12:00:00+03:00",
+      "nmId": 84512001,
+      "quantity": 1,
+      "retailPriceWithDisc": "1500.00",
+      "ppvzSalesCommission": "150.00",
+      "deliveryAmount": "50.00",
+      "advertisingAmount": "100.00"
+    },
+    {
+      "rrdId": 900014,
+      "srid": "wb-srid-5501",
+      "docTypeName": "Возврат",
+      "saleDt": "2026-12-08T12:00:00+03:00",
+      "nmId": 84512001,
+      "quantity": 1,
+      "retailPriceWithDisc": "1500.00",
+      "ppvzSalesCommission": "-150.00",
+      "deliveryAmount": "50.00",
+      "advertisingAmount": "0.00"
+    }
+  ],
+  "control": {
+    "operations": 2,
+    "revenue": "0.00"
+  }
+}
